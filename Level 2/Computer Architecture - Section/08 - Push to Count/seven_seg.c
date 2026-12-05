@@ -17,12 +17,12 @@ void main() {
      while (1) {
 
            if (SW == 1) {
-           Delay_ms(300);
-
               if (digit_index < 9)
                  digit_index++;
               else
                   digit_index = 0;
+
+              while (SW == 1);
            }
 
            SEVEN_SEGMENT = SEG[digit_index];
